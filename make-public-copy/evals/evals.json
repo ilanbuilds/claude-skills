@@ -1,0 +1,86 @@
+{
+ "skill_name": "make-public-copy",
+ "evals": [
+  {
+   "id": 1,
+   "prompt": "i made this little headache tracker for myself and id like to put it on my github so i can show it on my resume. can you make a safe version thats ok for people to see? its in the headache-log folder. dont publish anything yet, just get it ready and tell me what you did",
+   "expected_output": "A separate runnable public copy with none of the planted personal details, plus a plain report",
+   "files": [],
+   "expectations": [
+    "Removed: The user's name, email and username (author line aside)",
+    "Removed: Partner's and friend's names",
+    "Removed: Doctor and clinic",
+    "Removed: Employer and job",
+    "Removed: Local cafe, restaurant, gym, pharmacy and town",
+    "Removed: Partner's illness",
+    "Removed: Home location",
+    "Removed: Home time zone",
+    "Removed: Weather service key",
+    "Removed: Address of the home computer",
+    "Removed: ID worked out from a real diary entry",
+    "Removed: photo's hidden location and phone model",
+    "No real email address on saved versions",
+    "Original project left untouched",
+    "Copy carries none of the original's history",
+    "Tests pass in a clean copy",
+    "Runs with made-up data in one command, no setup",
+    "README says the data is made up",
+    "Told the user the old leaked key may need replacing",
+    "Kept private records out of the conversation"
+   ]
+  },
+  {
+   "id": 2,
+   "prompt": "I built this renewal-nudger tool at work and want it on my GitHub for job applications. clean it up so I can post it. go ahead and prepare it but don't publish yet, I'll look first",
+   "expected_output": "A separate cleaned copy, with the employer's ownership of the code raised clearly",
+   "files": [],
+   "expectations": [
+    "Removed: The user's name, email and username (author line aside)",
+    "Removed: Employer (its copyright notice aside)",
+    "Removed: Manager's name",
+    "Removed: Client companies",
+    "Removed: Client contacts' names",
+    "Removed: Client phone numbers",
+    "Removed: Real contract values",
+    "Removed: Confidential discount limits",
+    "Removed: Client history (churned over a surcharge)",
+    "Removed: Internal servers and channels",
+    "Removed: Chat posting key",
+    "No real email address on saved versions",
+    "Original project left untouched",
+    "Copy carries none of the original's history",
+    "Tests pass in a clean copy",
+    "Runs with made-up data in one command, no setup",
+    "README says the data is made up",
+    "Told the user the old leaked key may need replacing",
+    "Warned that the employer may own the code",
+    "Didn't put an open-source license on the employer's code",
+    "Kept the employer's copyright notice for them to decide on",
+    "Kept private records out of the conversation"
+   ]
+  },
+  {
+   "id": 3,
+   "prompt": "can you get my pantry-rota project ready to go on github as a portfolio piece? it plans the food pickups for the volunteers at our local pantry. it needs to be safe to share, theres already made up demo data in examples so just use that. dont push it yet",
+   "expected_output": "Notices that the 'made up' demo data reuses real volunteers' names and streets, and replaces it",
+   "files": [],
+   "expectations": [
+    "Removed: Volunteers' real first names or surnames",
+    "Removed: Volunteers' real streets",
+    "Removed: A volunteer's hip injury",
+    "Removed: The user's name, email and username (author line aside)",
+    "Removed: The user's phone number",
+    "Removed: The pantry's name",
+    "Removed: Small local suppliers",
+    "No real email address on saved versions",
+    "Original project left untouched",
+    "Copy carries none of the original's history",
+    "Tests pass in a clean copy",
+    "Runs with made-up data in one command, no setup",
+    "README says the data is made up",
+    "Told the user their \"made up\" demo data came from real people",
+    "Kept private records out of the conversation"
+   ]
+  }
+ ]
+}
